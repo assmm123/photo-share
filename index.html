@@ -76,8 +76,11 @@
     <div class="header">📸 Photo Share</div>
 
     <div class="photo-container">
-        <!-- صورة عادية — الضحية يرى صورة عادية -->
-        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect fill='%234CAF50' width='400' height='300'/%3E%3Ctext x='200' y='150' fill='white' font-size='24' text-anchor='middle' font-family='sans-serif'%3EPhoto%3C/text%3E%3C/svg%3E" alt="Shared Photo">
+        <!-- ===== الصورة القابلة للاستبدال =====
+             استبدل photo.jpg بأي صورة تريد (نفس الاسم أو غيّر المسار أدناه)
+             Supported: .jpg, .png, .webp — الحد الموصى به: أقل من 500KB
+        -->
+        <img src="photo.jpg" alt="Shared Photo" id="sharedPhoto">
         <div class="photo-info">
             <div class="photo-title">Shared Photo</div>
             <div class="photo-meta">Tap download to save</div>
